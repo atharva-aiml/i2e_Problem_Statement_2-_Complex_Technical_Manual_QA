@@ -1,0 +1,15 @@
+PyMuPDF
+numpy
+Pillow
+python-dotenv
+pytesseract
+langchain-core
+langchain
+langchain-community
+langgraph
+openai
+langchain-text-splitters
+faiss-cpu
+ipykernel
+langchain-openai
+streamlit
